@@ -1,4 +1,4 @@
-## Hi, I'm Alessia 👾
+## Hi, I'm Alessia 👾
 
 I'm a computational biologist at Human Technopole in Milan, wrapping up my PhD in Systems Medicine (Feb 2027). I like to play with messy biological data and turn them into something you can actually see and trust: microscopy images of thousands of brain organoids, spatial transcriptomics, and single-cell data from patients.
 
